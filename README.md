@@ -1,6 +1,6 @@
 # CRUD de Usuarios en PHP 🧩
 
-Este proyecto es una aplicación web básica para la gestión de usuarios mediante operaciones CRUD (Create, Read, Update, Delete). Desarrollada en PHP con enfoque en programación orientada a objetos (POO) y estructura modular escalable.
+CRUD básico en PHP con programación orientada a objetos: registro, listado, edición y eliminación de usuarios. Práctica académica (Ibero).
 
 ## ✨ Características
 - Registro, listado, edición y eliminación de usuarios
